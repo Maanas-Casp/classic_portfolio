@@ -1,0 +1,79 @@
+Maanas Suman 
+LinkedIn: https://wwwlinkedincom/in/ Maanas-Suman
+GitHub: https://githubcom/Maanas-Casp
+ 
+ 
+Rajeev Gandhi Memorial H.S School 
+Percentage: 78.60%
+Mount Litera Zee School School 
+Percentage: 77.60%
+Lovely Professional University 
+Bachelor of Technology - Computer Science and Engineering, CGPA: 7.88
+PROJECTS  
+Co-authored a research paper “Surveillance of Mosquitoes via Buzzing Sound,” published in
+Acta Tropica, Vol. 255, Article 107221
+Selected as Student Head for MIRAGE ’24, partnering with VRC Grands Pvt. Ltd. among 20+
+student organizations
+Elected of COO student led organization CodingBlocks LPU
+Oracle Cloud Infrastructure 2025 Certified Data Science Professional, Oracle
+Link: https://tinyurl.com/nv42mpwa
+ 
+Dec 2025 
+Email: maanas2003@gmail.com 
+Mobile: +91-9903131356
+Research Intern, Indian Institute of Technology Kharagpur 
+Jun 2025 - Jul 2025 
+ 
+ Oct 2025 
+ 
+Jul 2024
+Punjab, India
+Since Aug 2023
+Madhya Pradesh, India 
+Apr 2021 - Apr 2022 
+West Bengal, India 
+Apr 2019 - Apr 2020 
+Built a scalable fraud detection platform integrating real-time data streaming and predictive machine learning models
+to enhance transaction security
+Developed a real-time data pipeline using PySpark Structured Streaming, capable of handling 15K+ transactions per minute
+Built ingestion APIs handling 250+ requests/second using asynchronous processing and  Kafka- backed buffering
+for fault tolerance
+Tech Stack: Python, MongoDB, Spark, Docker, Kubernetes, AWS, Kafka 
+Worked on larger-scale academic datasets(1,000+ records) using python(Pandas, NumPy) and
+selenium. 
+Contributed to improving learning alignment and accessibility by 20% by synthesizing findings from 10+ research papers
+Enhanced evaluation accuracy of educational content by 40% through annotation and review of 200+ questions covering
+clarity, pedagogy, and critical thinking
+Lockit – Real-Time Fraud Detection System 
+Built and trained an XGBoost machine learning model on imbalanced datasets, achieving 94.2% classification accuracy
+SKILLS
+Languages:
+CS Fundamentals: 
+Framework/Tools:
+Soft Skills:
+Python, C++,JavaScript, Java, React, R, SQL
+Data Structures & Algorithms, Operating System, Computer Network
+ReactJS, NodeJs, PySpark, Kafka, Git & GitHub, TensorFlow 
+Leadership & Team Coordination, Problem Solving, Analytical Thinking, 
+Adaptability, Empathy 
+Cloud/Databases:
+ Rest APIs, MySQL, MongoDB, NLP, Docker, Kubernetes, IBM Cloud 
+EDUCATION
+Nov 2025 
+Developed a React-based engagement platform with an integrated AI chatbot to enhance user interaction. 
+Automated email and contact workflows using EmailJS, achieving 100% automation of manual responses
+Designed a fully responsive user interface, achieving 95% mobile compatibility as measured by Lighthouse
+Tech Stack:  React.js, JavaScript, HTML5, CSS3, EmailJS, REST APIs, Vercel 
+Tomato – Email Automation & Contact System with AI Chatbot 
+Developed an AI chatbot handling 300+ queries, boosting user interaction time by 2×
+Sep 2024
+May 2024
+Microservices Architecture And Implementation, IBM  
+Link: https://tinyurl.com/j88UUn
+Oct 2025 
+ACHIEVEMENT
+INTERNSHIP
+CERTIFICATES
+Link: https://tomato-food-delivery-sand.vercel.app/ 
+
+---PAGE BREAK---
